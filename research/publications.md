@@ -7,7 +7,11 @@ breadcrumb:
 permalink: /research/publications/
 ---
 
+<div class="glass-panel" markdown="1">
+
 Our research outputs include peer-reviewed papers, technical reports, and other resources intended to advance the field of AI safety.
+
+</div>
 
 ## Papers
 

@@ -23,19 +23,13 @@ job:
   apply_url: "https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform"
 ---
 
-## Context
-
-{% include about-aixi-labs.md %}
-
-You'd be joining a three-person core team — {% include team-roster.md %} — at an early stage. We are not an established engineering org, so you'd help build our empirical research capability essentially from scratch.
-
 ## Minimum qualifications
 
 - Mathematical background sufficient to rapidly upskill on algorithmic information theory, AIXI, Bayesian statistics, and reinforcement learning theory (existing expertise on these topics not required).
 - Proven ability to independently design, build, and run experiments with modern LLM-based agents.
 - Ability to identify a worthwhile question, and drive it to a concrete result with minimal oversight.
 - Strong verbal and written communication skills.
-- Willingness to work as one of a very small core team (currently three people), which means owning problems end-to-end, including infrastructure and "glue work" a larger team would delegate.
+- Willingness to work as one of a very small core team, which means owning problems end-to-end, including infrastructure and "glue work" a larger team would delegate.
 
 ## Preferred qualifications
 

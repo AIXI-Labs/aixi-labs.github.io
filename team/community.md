@@ -4,22 +4,25 @@ title: Learning & Community
 permalink: /team/community/
 ---
 
-AIXI Labs helps run community events and meetings about information theory and universal artificial intelligence (UAI).
+<div class="glass-panel">
+  <p>AIXI Labs helps run <strong>community events</strong> and <strong>reading groups</strong> about information theory and universal artificial intelligence (UAI).</p>
+  <p>Below are some examples of such communities, along with educational resources about AIXI, Solomonoff induction, and related topics.</p>
+</div>
 
-Below are some examples of such communities, along with educational resources about AIXI, Solomonoff induction, and related topics.
-
-## Join our Community
+## Meet the community {#join-our-community}
 
 We regularly hold meetings online to talk about Solomonoff induction, AIXI, and related topics, all open to the public.
 
 <div class="focus-cards focus-cards-2">
   <section class="focus-card">
-    <h3><a href="https://uaiasi.com/">uaiasi.com</a></h3>
-    <p>Join our community hub for Universal Algorithmic Intelligence. See the calendar for meeting times and links.</p>
+    <h3><a href="https://uaiasi.com/">UAIASI Reading Group</a></h3>
+    <p>Every week, the UAIASI community meets online to discuss topics relating to Universal Algorithmic Intelligence.</p>
+    <p>We often bring in guest speakers too, so check the calendar for more information about upcoming talks!</p>
   </section>
   <section class="focus-card">
     <h3><a href="https://discord.gg/Ex2UUK87jg">AIXI Discord</a></h3>
-    <p>A more interactive way to join our community and discuss research interests.</p>
+    <p>Anyone can join our community Discord.</p>
+    <p>This is a more interactive way to join our community and discuss research interests with people all over the world.</p>
   </section>
 </div>
 
@@ -35,6 +38,25 @@ Through our relationship with advisor [Jan Farrell](https://www.linkedin.com/in/
 <div class="portrait-row">
   <a href="https://www.hutter1.net/"><img src="{{ '/assets/img/marcushutter.jpg' | relative_url }}" alt="Marcus Hutter" class="founder-portrait" /></a>
   <p><strong>Marcus Hutter</strong> (1967–present) developed the mathematical model of artificial general intelligence (AGI) named AIXI. He works as a senior researcher at DeepMind, and part-time Research Director at AIXI Labs.</p>
+</div>
+
+<div class="chalk-callout">
+  <svg class="chalk-arrow" viewBox="0 0 140 95" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="chalk-rough" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.8" />
+      </filter>
+    </defs>
+    <g filter="url(#chalk-rough)" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <!-- swoop out from the note, one curly loop, then down-left to the title -->
+      <path d="M134 24 C 108 8, 80 12, 80 32 C 80 50, 104 50, 101 33 C 98 17, 66 20, 50 40 C 37 56, 25 70, 15 86" />
+      <!-- arrowhead -->
+      <path d="M15 86 L 13 68" />
+      <path d="M15 86 L 30 77" />
+    </g>
+  </svg>
+  <p class="chalk-note">New to AIXI? This is the best place to start!</p>
 </div>
 
 <details class="toggle-section" id="key-resources">

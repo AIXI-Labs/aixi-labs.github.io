@@ -4,9 +4,13 @@ title: Contact Us
 permalink: /contact/
 ---
 
+<div class="glass-panel" markdown="1">
+
 We welcome inquiries from researchers, potential collaborators, supporters, and anyone interested in our work.
 
 Follow us on [GitHub](https://github.com/{{ site.github_username }}) for open-source work.
+
+</div>
 
 ## Areas of Contact
 
