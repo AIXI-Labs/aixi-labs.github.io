@@ -24,15 +24,16 @@ job:
   apply_url: "https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform"
 ---
 
-## Context
-
-{% include about-aixi-labs.md %}
+<div class="glass-panel">
+  <p><strong>Please note:</strong> we are slowing down our fellowship program. We will be taking on fewer cohorts and focusing on exceptional candidates who already have some research experience.</p>
+  <p>Due to the high volume of applications we cannot give you advice on your specific circumstances until you apply. Sorry about any inconvenience this may cause!</p>
+</div>
 
 ## About the AIXI fellowship
 
-Our fellowship is a **quarterly, rolling program** for researchers who want to work on this agenda under the close mentorship of our core team — {% include team-roster.md %}.
+Our fellowship is for researchers who want to work on this agenda under the close mentorship of our core team — {% include team-roster.md %}.
 
-Fellows pursue a focused research project over roughly a quarter, and receive a **monthly stipend plus a compute budget** for machine-learning work. The fellowship is **fully remote** — you may work from anywhere in the world, or from our Berkeley or London bases. Applications are reviewed on a rolling basis, and previous applicants remain eligible for later rounds. In exceptional cases, fellowships may be renewed.
+Fellows pursue a focused research project over roughly a quarter, and receive a **monthly stipend plus a compute budget** for machine-learning work. The fellowship can be completed remotely. Applications are reviewed on a rolling basis, and previous applicants remain eligible for later rounds. In exceptional cases, fellowships may be renewed.
 
 ## Minimum qualifications
 
@@ -53,3 +54,4 @@ Fellows pursue a focused research project over roughly a quarter, and receive a 
 - Pursue a **self-directed research project** aligned with our algorithmic-information-theoretic approach to AI safety, spanning anything from foundational theory to empirical tests with LLM-based agents.
 - Shape the direction of your project around your own strengths and interests — we support a range of work within this framework.
 - Contribute papers, blog posts, or other written output that communicates your results to the broader AI safety and ML research communities.
+- **For more insight on what your project may look like, check out our [UAIASI blog posts](https://uaiasi.com/).**

@@ -1,7 +1,7 @@
 ---
 layout: job
 title: "Machine Learning Research Scientist"
-meta-description: "AIXI Labs is hiring a Machine Learning Research Scientist to connect algorithmic information theory to empirical AI safety research on LLM-based agents. Berkeley, US or London, UK. $150,000–$250,000/year."
+meta-description: "AIXI Labs is hiring a Machine Learning Research Scientist to model how machine learning systems generalize using algorithmic information theory, and test those models with experiments on transformers. Berkeley, US or London, UK. $150,000–$250,000/year."
 
 # --- Structured job fields ---
 job:
@@ -23,11 +23,9 @@ job:
   apply_url: "https://docs.google.com/forms/d/e/1FAIpQLSdpKSZKcMUZCkMaBncmbDSSdVcHKodDmdALUTOOheGF_NMHuQ/viewform"
 ---
 
-## Context
-
-{% include about-aixi-labs.md %}
-
-You'd be joining a three-person core team — {% include team-roster.md %} — at an early stage. We are not an established engineering org, so you'd help build our empirical research capability essentially from scratch. We will look into raising salaries in Berkeley soon; if you think you'd be a strong fit, please apply regardless of where your expectations fall relative to the listed range.
+<div class="glass-panel">
+  <p>We will look into raising salaries in Berkeley soon; if you think you'd be a strong fit, please apply regardless of where your expectations fall relative to the listed range.</p>
+</div>
 
 ## Minimum qualifications
 
@@ -35,7 +33,7 @@ You'd be joining a three-person core team — {% include team-roster.md %} — a
 - Proven ability to independently design, build, and run experiments with modern LLM-based agents.
 - Ability to identify a worthwhile question, and drive it to a concrete result with minimal oversight.
 - Strong verbal and written communication skills.
-- Willingness to work as one of a very small core team (currently three people), which means owning problems end-to-end, including infrastructure and "glue work" a larger team would delegate.
+- Willingness to work as one of a very small core team, which means owning problems end-to-end, including infrastructure and "glue work" a larger team would delegate.
 
 ## Preferred qualifications
 
@@ -47,7 +45,7 @@ You'd be joining a three-person core team — {% include team-roster.md %} — a
 
 ## Responsibilities
 
-- Design and run experiments on LLM-based agents that test theoretically-predicted risk factors for loss of control (e.g. deceptive or power-seeking behavior) under realistic conditions.
-- Build and evaluate safety mitigations motivated by our theoretical work, and report honestly on where they hold up and where they don't.
-- Directly help shape the research agenda — with a team this size, your judgment about which experiments are worth running will materially affect what we work on.
-- Contribute to papers, blog posts, or other written output that communicates results to the broader AI safety and ML research communities.
+- Develop and apply tools from algorithmic information theory to mathematically model how machine learning systems generalize.
+- Design experiments with transformers to test theoretical models.
+- Supervise research fellow projects.
+- Actively shape our AI safety research agenda.
