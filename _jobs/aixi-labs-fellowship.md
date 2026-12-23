@@ -30,7 +30,9 @@ job:
 
 ## About the AIXI fellowship
 
-Our fellowship is a **quarterly, rolling program** for researchers who want to work on this agenda under the close mentorship of our core team — {% include team-roster.md %}.
+Our fellowship is for researchers who want to work on this agenda under the close mentorship of our core team — {% include team-roster.md %}.
+
+**Please note:** we are slowing down our fellowship program. We will be taking on fewer cohorts and focusing on exceptional candidates who already have some research experience.
 
 Fellows pursue a focused research project over roughly a quarter, and receive a **monthly stipend plus a compute budget** for machine-learning work. The fellowship is **fully remote** — you may work from anywhere in the world, or from our London base. Applications are reviewed on a rolling basis, and previous applicants remain eligible for later rounds. In exceptional cases, fellowships may be renewed.
 

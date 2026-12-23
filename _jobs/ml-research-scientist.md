@@ -1,7 +1,7 @@
 ---
 layout: job
 title: "Machine Learning Research Scientist"
-meta-description: "AIXI Labs is hiring a Machine Learning Research Scientist to connect algorithmic information theory to empirical AI safety research on LLM-based agents. London, UK. £120,000–£160,000/year."
+meta-description: "AIXI Labs is hiring a Machine Learning Research Scientist to model how machine learning systems generalize using algorithmic information theory, and test those models with experiments on transformers. London, UK. £120,000–£160,000/year."
 
 # --- Structured job fields ---
 job:
@@ -47,7 +47,7 @@ You'd be joining a three-person core team — {% include team-roster.md %} — a
 
 ## Responsibilities
 
-- Design and run experiments on LLM-based agents that test theoretically-predicted risk factors for loss of control (e.g. deceptive or power-seeking behavior) under realistic conditions.
-- Build and evaluate safety mitigations motivated by our theoretical work, and report honestly on where they hold up and where they don't.
-- Directly help shape the research agenda — with a team this size, your judgment about which experiments are worth running will materially affect what we work on.
-- Contribute to papers, blog posts, or other written output that communicates results to the broader AI safety and ML research communities.
+- Develop and apply tools from algorithmic information theory to mathematically model how machine learning systems generalize.
+- Design experiments with transformers to test theoretical models.
+- Supervise research fellow projects.
+- Actively shape our AI safety research agenda.
