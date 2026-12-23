@@ -1,7 +1,7 @@
 ---
 layout: job
 title: "AIXI Labs Research Fellowship"
-meta-description: "AIXI Labs offers research fellowships connecting algorithmic information theory to AI safety, mentored by Cole Wyeth, Marcus Hutter, and Aram Ebtekar. Fully remote worldwide, or London, UK. £1,700–£3,300/month stipend and a compute budget."
+meta-description: "AIXI Labs offers research fellowships connecting algorithmic information theory to AI safety, mentored by Cole Wyeth, Marcus Hutter, and Aram Ebtekar. Fully remote worldwide, or Berkeley, US or London, UK. £2,000–£3,500/month stipend and a compute budget."
 
 # --- Structured job fields ---
 job:
@@ -9,12 +9,12 @@ job:
   category: "fellowship"
   employment_type: TEMPORARY
   employment_type_display: "Fellowship"
-  location_display: "Remote (worldwide), or London, UK"
+  location_display: "Remote (worldwide), or Berkeley, US or London, UK"
   location_locality: "London"
   location_country: "GB"
   remote: true
   salary_min: 2000
-  salary_max: 3300
+  salary_max: 3500
   salary_display: "£2,000 – £3,500"
   salary_currency: "GBP"
   salary_period: "month"
