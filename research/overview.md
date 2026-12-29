@@ -7,7 +7,10 @@ breadcrumb:
 permalink: /research/
 ---
 
-<img src="{{ '/assets/img/aixi_formula.png' | relative_url }}" alt="AIXI formula" class="research-formula" />
+<div class="formula-tip" tabindex="0" aria-describedby="formula-tip-text">
+  <img src="{{ '/assets/img/aixi_formula.png' | relative_url }}" alt="AIXI formula" class="research-formula" />
+  <span class="formula-tip-box" id="formula-tip-text" role="tooltip">The AIXI equation: Marcus Hutter’s mathematical definition of artificial general intelligence.</span>
+</div>
 
 ## What's in a name?
 
@@ -60,39 +63,7 @@ Alongside the [name's many previous meanings](https://www.hutter1.net/ai/uaibook
   });
 </script>
 
-## Why this approach?
-
-Most AI research today sits in one of two categories:
-
-- Methods that are fast and mathematically clean in narrow settings
-- Methods that are practical for frontier applications but opaque to safety analysis.
-
-Our core focus is the third intersection: methods that are **general** enough to describe powerful agents and amenable to mathematical **analysis** to support rigorous safety claims.
-
-Aligning a hypothetical superintelligence requires a concerted effort in this historically neglected direction.
-
-<img class="approach-diagram" src="{{ '/assets/img/aixi_venn_diagram_v4.svg' | relative_url }}" alt="Venn diagram of Fast, General and Analyzable methods: Frontier AI is Fast and General, Textbook RL is Fast and Analyzable, and AIXI, our focus, is General and Analyzable" />
-
-<p class="summary-hint" hidden>Click the toggle below to switch between the compact and ‘plain English’ summaries.</p>
-
-<div class="summary-toggle">
-  <button type="button" class="summary-switch" role="switch" aria-checked="false"
-          aria-controls="summary-compact-how summary-plain-how" aria-label="Plain English summary" hidden>
-    <span class="summary-switch-knob"></span>
-  </button>
-  <div class="summary-text">
-    <div class="summary-compact" id="summary-compact-how">
-      <p>Thus, we formally examine behaviors, capabilities, risks and mitigations for idealized agents in fully general environments. We aim to port the most promising methods to modern LLM-based agents, and test principled hypotheses on these agents. Since our analyses are based on a very general model of superintelligence, we gain confidence that any experimentally validated conclusions will generalize and scale to future AI systems.</p>
-    </div>
-    <div class="summary-plain" id="summary-plain-how" hidden>
-      <p>Just as physicists simplify the real world into idealised models, we study AI through an idealised mathematical model.</p>
-      <p>AIXI is a theoretically perfect learner and perfect planner rolled into one. It considers every possible explanation of the world it’s in, works out which actions lead to the best outcome, and acts accordingly. We prove what must be true about this “perfect” agent’s behaviour across a huge range of possible environments.</p>
-      <p>We then test whether the same patterns appear in today’s AI agents. Because AIXI is so general, conclusions that hold up in both are likely to apply to future, more powerful AI systems too.</p>
-    </div>
-  </div>
-</div>
-
-<hr class="section-sep" />
+<p class="examples-intro">Some examples of questions that we are interested in exploring include:</p>
 
 <div class="focus-cards">
   <section class="focus-card">
@@ -107,6 +78,40 @@ Aligning a hypothetical superintelligence requires a concerted effort in this hi
     <h3>Safety Mitigations</h3>
     <p>Do existing safety proposals generalize in the limit of high capabilities? Does modeling this limit suggest any new safety techniques?</p>
   </section>
+</div>
+
+## Why this approach?
+
+Most AI research today sits in one of two categories:
+
+- Methods that are **fast** and **mathematically clean** in **narrow** settings
+- Methods that are **practical** for frontier applications but **opaque to safety analysis**.
+
+<p class="focus-quote">Our core focus is the third intersection: methods that are <strong>general</strong> enough to describe powerful agents and amenable to mathematical <strong>analysis</strong> to support rigorous safety claims.</p>
+
+Aligning a hypothetical superintelligence requires a concerted effort in this historically neglected direction.
+
+<img class="approach-diagram" src="{{ '/assets/img/aixi_venn_diagram_v4.svg' | relative_url }}" alt="Venn diagram of Fast, General and Analyzable methods: Frontier AI is Fast and General, Textbook RL is Fast and Analyzable, and AIXI, our focus, is General and Analyzable" />
+
+<p class="summary-hint" hidden>Click the toggle below to switch between the compact and ‘plain English’ summaries.</p>
+
+<div class="summary-toggle">
+  <button type="button" class="summary-switch" role="switch" aria-checked="false"
+          aria-controls="summary-compact-how summary-plain-how" aria-label="Plain English summary" hidden>
+    <span class="summary-switch-knob"></span>
+  </button>
+  <div class="summary-text">
+    <div class="summary-compact" id="summary-compact-how">
+      <p>Thus, we formally examine behaviors, capabilities, risks and mitigations for idealized agents in fully general environments.</p>
+      <p>We aim to <strong>port the most promising methods</strong> to modern LLM-based agents, and test principled hypotheses on these agents.</p>
+      <p>Since our analyses are based on a very general model of superintelligence, we gain confidence that any experimentally validated conclusions will <strong>generalize and scale to future AI systems</strong>.</p>
+    </div>
+    <div class="summary-plain" id="summary-plain-how" hidden>
+      <p>Just as physicists simplify the real world into idealised models, <strong>we study AI by using an idealised mathematical model</strong>.</p>
+      <p>AIXI is a theoretically <strong>perfect learner</strong> and <strong>perfect planner</strong> rolled into one. It considers every possible explanation of the world it’s in, works out which actions lead to the best outcome, and acts accordingly. We prove what must be true about this “perfect” agent’s behaviour across a huge range of possible environments.</p>
+      <p>We then test whether the same patterns appear in today’s AI agents. Because AIXI is <em>so</em> general, conclusions that hold up in both are likely to apply to future, more powerful AI systems too.</p>
+    </div>
+  </div>
 </div>
 
 <hr class="section-sep" />

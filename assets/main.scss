@@ -3,7 +3,7 @@
 ---
 
 // Fonts for the homepage hero
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:opsz@8..60&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:opsz@8..60&display=swap");
 
 // Override Minima variables for a refined look
 $text-color:       #1e293b;
@@ -479,6 +479,78 @@ $content-width:    720px;
   font-weight: 600;
 }
 
+// Shared "glass" look for the site's corner-flag text boxes (.focus-card and
+// .value-list li): slightly rounded corners, a frosted translucent white fill
+// with a soft highlight, and a subtle grey drop shadow. overflow: hidden clips
+// the corner flag to the rounded corner.
+@mixin glass-box {
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.62) 100%);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  backdrop-filter: blur(10px) saturate(140%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 1px 3px rgba(15, 23, 42, 0.10),
+    0 6px 18px rgba(15, 23, 42, 0.14);
+}
+
+// Plain glass text box (same look as the cards, but no corner flag),
+// e.g. the intro on Learning & Community.
+.glass-panel {
+  @include glass-box;
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.5rem;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Learning & Community: hand-drawn "chalkboard" arrow and note pointing at
+// the Key Resources toggle. The arrow tip sits just above the title's end.
+.chalk-callout {
+  display: flex;
+  align-items: flex-start;
+  margin: 2rem 0 -1.25rem 12.5rem; // pull the toggle up so the tip nearly touches it
+  color: #1a1a1a;
+
+  .chalk-arrow {
+    flex: none;
+    width: 140px;
+    height: 95px;
+  }
+
+  .chalk-note {
+    margin: 0.35rem 0 0 0.25rem;
+    font-family: "Caveat", cursive;
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 1.1;
+    transform: rotate(-3deg);
+    transform-origin: left center;
+  }
+
+  @include media-query($on-palm) {
+    margin-left: 4rem;
+
+    .chalk-arrow {
+      width: 96px;
+      height: 65px;
+    }
+
+    .chalk-note {
+      font-size: 1.35rem;
+    }
+  }
+}
+
+// Research › Overview: lead-in line above the research-area cards, with extra
+// space separating it from the "What do we do?" text above.
+.examples-intro {
+  margin-top: 2.5rem;
+}
+
 // Research › Overview: three research-area cards side by side, corner-flag accent
 .focus-cards {
   display: grid;
@@ -502,8 +574,7 @@ $content-width:    720px;
   position: relative;
   min-height: 11rem;
   padding: 1.25rem 1.25rem 1.5rem 1.75rem;
-  border: 1px solid $text-color;
-  background: #fff;
+  @include glass-box;
 
   // Solid triangle in the top-left corner
   &::before {
@@ -528,6 +599,10 @@ $content-width:    720px;
     line-height: 1.55;
   }
 
+  p + p {
+    margin-top: 0.6rem;
+  }
+
   .focus-cards-2 & {
     min-height: 0;
   }
@@ -550,15 +625,14 @@ $content-width:    720px;
     position: relative;
     margin: 0;
     padding: 1.25rem 1.5rem 1.25rem 2.25rem;
-    border: 1px solid #c8ccd1;
-    background: #fff;
+    @include glass-box;
 
     // Solid triangle in the top-left corner, as on .focus-card
     &::before {
       content: "";
       position: absolute;
-      top: -1px;
-      left: -1px;
+      top: 0;
+      left: 0;
       border-style: solid;
       border-width: 22px 22px 0 0;
       border-color: $text-color transparent transparent transparent;
@@ -757,6 +831,13 @@ $content-width:    720px;
   }
 }
 
+// Research › Overview: the "third intersection" sentence, set off like a quote
+// with a thin vertical rule on its left.
+.focus-quote {
+  border-left: 3px solid $grey-color;
+  padding-left: 1rem;
+}
+
 // Research › Overview: Venn diagram under "Why this approach?". Up to 840px wide,
 // centred on the text column and allowed to extend past it on wide screens.
 .approach-diagram {
@@ -822,6 +903,61 @@ $content-width:    720px;
   display: block;
   margin: 0 0 1.5rem;
   border-radius: 4px;
+}
+
+// Research › Overview: hovering (or focusing/tapping) the AIXI equation shows
+// a small explanatory box below it for as long as the pointer stays on it.
+.formula-tip {
+  position: relative;
+  display: table; // shrink to the image's width so only the equation triggers it
+  max-width: 100%;
+  margin: 0 0 1.5rem;
+  outline: none;
+
+  .research-formula {
+    margin: 0;
+  }
+}
+
+.formula-tip-box {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  z-index: 10;
+  width: 320px;
+  max-width: calc(100vw - 2rem); // plain CSS, no min(): older Sass builds reject it
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  background: $grey-color-dark;
+  color: #fff;
+  font-size: $small-font-size;
+  line-height: 1.4;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, -4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+
+  // little arrow pointing up at the equation
+  &::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -6px;
+    border: 6px solid transparent;
+    border-bottom-color: $grey-color-dark;
+  }
+}
+
+.formula-tip:hover .formula-tip-box,
+.formula-tip:focus .formula-tip-box,
+.formula-tip:focus-within .formula-tip-box {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
 }
 
 .home p:last-of-type a {

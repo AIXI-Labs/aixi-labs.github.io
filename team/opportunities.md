@@ -7,7 +7,13 @@ breadcrumb:
 permalink: /team/opportunities/
 ---
 
-There are many ways to contribute to our mission of reducing existential risk via understanding intelligence from first principles. For most people, the best way to get involved will be via the educational resources and reading group on our [Learning & Community page](/team/community/). Many of our research fellows began as regular contributors to the reading group.
+<div class="glass-panel" markdown="1">
+
+There are many ways to contribute to our mission of reducing existential risk via understanding intelligence from first principles.
+
+For most people, the best way to get involved will be via the educational resources and reading group on our [Learning & Community page](/team/community/). Many of our research fellows began as regular contributors to the reading group.
+
+</div>
 
 ## Open roles
 

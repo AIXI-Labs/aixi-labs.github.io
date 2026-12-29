@@ -4,7 +4,11 @@ title: Blog
 permalink: /blog/
 ---
 
+<div class="glass-panel" markdown="1">
+
 Stay up to date with our latest research, announcements, and organizational updates.
+
+</div>
 
 ## Latest Posts
 
