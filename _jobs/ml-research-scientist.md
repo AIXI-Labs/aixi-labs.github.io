@@ -1,7 +1,7 @@
 ---
 layout: job
 title: "Machine Learning Research Scientist"
-meta-description: "AIXI Labs is hiring a Machine Learning Research Scientist to model how machine learning systems generalize using algorithmic information theory, and test those models with experiments on transformers. Berkeley, US or London, UK. $150,000–$250,000/year."
+meta-description: "AIXI Labs is hiring a Machine Learning Research Scientist to model the generalization and safety properties of machine learning systems using algorithmic information theory, and test those models with experiments on transformers. Berkeley, US or London, UK. $150,000–$250,000/year."
 
 # --- Structured job fields ---
 job:
@@ -45,7 +45,7 @@ job:
 
 ## Responsibilities
 
-- Develop and apply tools from algorithmic information theory to mathematically model how machine learning systems generalize.
+- Develop and apply tools from algorithmic information theory to mathematically model the generalization and safety properties of machine learning systems.
 - Design experiments with transformers to test theoretical models.
 - Supervise research fellow projects.
 - Actively shape our AI safety research agenda.
