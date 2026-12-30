@@ -11,7 +11,7 @@ permalink: /team/
 
 <ul class="team-grid">
   <li>
-    <a href="https://colewyeth.com/"><img class="team-photo" src="{{ '/assets/img/cw_pilot_headshot.jpeg' | relative_url }}" alt="Cole Wyeth" /></a>
+    <a href="https://colewyeth.com/"><img class="team-photo" src="{{ '/assets/img/cw_headshot_pilot.jpeg' | relative_url }}" alt="Cole Wyeth" /></a>
     <a class="team-name" href="https://colewyeth.com/">Cole Wyeth</a>
     <span class="team-role">Founder &amp; Executive Director</span>
   </li>
